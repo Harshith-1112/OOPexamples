@@ -1,0 +1,98 @@
+Day-17
+
+3/11/2025
+
+
+OOP:
+
+OOP'S  wrong
+
+(Object Oriented Programming)
+
+1.Encapsulation
+2.Inheritance
+3.Polymorphism
+
+Class and Object:
+
+1. Class is group of elements having common properties and behaviours.
+   Object is an individual element in the group of elements having physical properties and physical behaviours.
+
+2. Class is virtual
+   Object is physical or real.
+
+3. Class is virtual encapsulation of properties and behaviours.
+   Object is physical encapsulation of properties and behaviours.
+
+4. Class is Generalization
+   Object is Specialization
+
+5. Class is blue print for objects.
+   Object instance of a class.
+
+
+Class Structure in Java:
+
+a basic class in java has the following structure
+
+// access modifier+class keyword+class name
+public class ClassName{
+	// fields(attributes/properties)
+	// datatypes+ variable name
+	private datatype fieldName;
+
+	// methods (behaviours/operations)
+	public returnType methodName(parameters){
+		//method body
+		// logic and operations
+	}
+] 
+
+Member methods of a class:
+
+member methods are functions defined within a class that perform operations on the class data or provide certain functionality. they represent the behaviours of the Objects created from the class.
+
+types of member methods
+
+1. Accessor Methods (Getters): return the value of primitive attribute.
+2. Mutator methods(setter): modify the value of primitive attributes
+3. Operations Methods: perform operations using the class attribute.
+4. Static Methods: belonging to the class rather than objects.
+5. Final Methods: cannot be over ridden by subclass.
+6. Abstract Methods: method without implementation(used in abstract classes).
+
+
+
+Method structure:
+
+accessesModifier [static][final] returnType methodName (ParameterList){
+//method body
+// logic and operations
+// return value;// if return type is not void.
+}
+
+Creating Objects:
+
+ClassName objName=new ClassName();
+
+
+Example:
+
+named BankAccount
+
+accountholder
+accountNumber;
+balance;
+
+createAccount();
+deposit()
+>=500&&multiples of 100
+withdraw:- &&multiples of 100>=500 < accountbalance
+accountinfo()
+
+
+
+
+
+
+
